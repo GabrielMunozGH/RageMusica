@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ES">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheetare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+      rel="stylesheet" 
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" />
+    <link rel="stylesheet" href="assets/css/catalogo.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH"/>
+
+  </head>
+
+<body>
+    <header class="margen">
+        <div>
+          <img src="assets/img/disco.webp" alt="Logo" class="logo" onclick="window.location.href=' index.html ';" >
+          <span class="logo-text" onclick="window.location.href=' index.html ';">RageMusic</span>
+        </div>
+      
+        <!-- Seccion 2/ Usuarios -->
+        <div class="derecha">
+          <div class="justify-content-end">
+            <div class="btn-group" role="group">
+              <button id="btnGroupDrop1" type="button" class="btn btn-secondary dropdown-toggle marco-acceder" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                Acceder
+              </button>
+              <div class="dropdown-menu dropdown-menu-end">
+                <a class="dropdown-item" href="html/iniciosesion.html" onclick="abrirModal('login')">Iniciar Sesión</a>
+                <a class="dropdown-item" href="html/registro.html" onclick="abrirModal('registro')">Registrarse</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal fade" id="usuarioModal" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content">
+              
+                <div class="modal-header text-right">
+                  <h5 class="modal-title" id="modalTitulo"></h5>
+                  <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+                    <span aria-hidden="true">&times;</span>
+                  </button>
+                </div>
+
+                <div class="modal-body" id="modalContenido">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Seccion 2/ Usuarios -->
+
+        <div class="btn-group" role="group" aria-label="Button group with nested dropdown">
+
+          <button type="button" class="btn btn-secondary" onclick="window.location.href=' index.html ';">
+            Home
+          </button>
+
+          <button type="button" class="btn btn-secondary" onclick="window.location.href=' html/blogs.html ';">
+            Blogs
+          </button>
+
+          
+          <button type="button" class="btn btn-secondary" onclick="window.location.href=' html/nosotros.html ';">Nosotros</button>
+          
+          <button type="button" class="btn btn-secondary" onclick="window.location.href=' html/contacto.html ';">
+            Contacto
+          </button>
+          
+          <!-- "boton desplegable"# -->
+          <div class="btn-group" role="group">
+            <button id="btnGroupDrop1" type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Productos
+            </button>
+            <div class="dropdown-menu" aria-labelledby="btnGroupDrop1">
+              <a class="dropdown-item" href="html/productos/vinilos.html">Vinilos</a>
+              <a class="dropdown-item" href="html/productos/cds.html">CDs</a>
+            </div>
+          </div> 
+          
+          <button type="button" class="btn btn-secondary" onclick="window.location.href=' html/carrito.html ';">
+            Carro
+          </button>
+        </div>
+        <!-- "boton desplegable"# -->
+
+    </header>
+    
+    <main>
+      <hr class="dropdown-divider">
+    
+
+    <div class="cuerpo">
+      <div>
+        <h1> RageMusic </h1>
+      </div>
+
+      <div>
+        <h3 class="centrar">Discos más Recientes</h3>
+        <div class="contenedor-superpuesto">
+          <a id="linkDisco" href="html\productos\vinilos.html">
+            <img id="imagenFondo" src="assets\img\disco_1.webp" alt="Disco_1" class="detras imagen_rotativa">
+          </a>
+
+          <img src="assets\img\disco.webp" alt="Disco" class="disco delante">
+
+          <div class="puntos-selector">
+            <span class="punto activo" onclick="mostrarImagen(0)"></span>
+            <span class="punto" onclick="mostrarImagen(1)"></span>
+            <span class="punto" onclick="mostrarImagen(2)"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="iconos">
+      <hr>
+      <section class="catalogo">
+
+        <div class= "producto">
+          <img src="assets/img/disco-icono.webp" alt="Icono-Dico" onclick="window.location.href='html/productos/cds.html';" />
+          <h3>CDs</h3>
+        </div>
+
+        <div class= "producto">
+          <img src="assets/img/vinilo-icono.webp" alt="Icono-Vinilo" onclick="window.location.href='html/productos/vinilos.html';" />
+          <h3>Vinilos</h3>
+        </div>
+
+        <div class= "producto">
+          <img src="assets/img/Novedades-icono.webp" alt="Icono-Blogs" onclick="window.location.href='html/blogs.html';" />
+          <h3>Blog</h3>
+        </div>
+
+      </section>
+    </div>
+
+
+    <footer class="margen">
+      <div>
+        <h2>Contacto</h2>
+          <p>Email: contacto@ragemusica.com<br>
+            Teléfono: +56 9 12341234
+          </p>
+      </div>
+
+      <div class="derecha">
+        <h3  onclick="window.location.href='html/nosotros.html';">Sobre Nosotros</h3>
+      </div>
+    </footer>
+        
+    
+</body>
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script> 
+  <script src="assets/js/script.js"> </script>
+
+
+</html>
